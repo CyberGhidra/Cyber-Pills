@@ -1,5 +1,5 @@
 ITALIAN VERSION : 
-Ciao a tutti,
+Ciao,
 questa è la mia repository dove caricherò il mio piano di studio e i test pratici che svolgerò nell’ambito Blue Team e Red Team.
 Qui troverete analisi, esercizi e appunti riguardanti networking di base (teoria e pratica CCNA), concetti di sicurezza tratti dal libro CompTIA Security+ e dai corsi di TCM Security.
 
